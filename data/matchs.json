@@ -1,6 +1,6 @@
 {
  "version": 1,
- "maj": "2026-12-07T02:03:53.772Z",
+ "maj": "2026-12-12T19:51:39.369Z",
  "equipe": {
   "nom": "HBC CHATEAU-RENARD",
   "court": "Château-Renard",
@@ -302,8 +302,8 @@
    "journee": 9,
    "competition": "Championnat départemental SF",
    "poule": "Poule 1",
-   "date": null,
-   "heureConnue": false,
+   "date": "2027-01-24T14:00:00+01:00",
+   "heureConnue": true,
    "weekend": {
     "debut": "2027-01-22",
     "fin": "2027-01-24"
@@ -317,8 +317,15 @@
    "score": null,
    "resultat": null,
    "forfait": null,
-   "equipementId": null,
-   "salle": null,
+   "equipementId": "3321",
+   "salle": {
+    "nom": "COMPLEXE SPORTIF DE TRIGUERES",
+    "rue": "LIEU DIT L'ILE DU MOULIN",
+    "cp": "45220",
+    "ville": "TRIGUERES",
+    "lat": 47.93578,
+    "lng": 2.94768
+   },
    "url": "https://www.ffhandball.fr/competitions/saison-2026-2027-22/departemental/cd45-championnat-sf-2026-2027-32960/poule-196333/rencontre-2719678/"
   },
   {
@@ -326,8 +333,8 @@
    "journee": 10,
    "competition": "Championnat départemental SF",
    "poule": "Poule 1",
-   "date": null,
-   "heureConnue": false,
+   "date": "2027-01-31T14:00:00+01:00",
+   "heureConnue": true,
    "weekend": {
     "debut": "2027-01-29",
     "fin": "2027-01-31"
@@ -341,8 +348,15 @@
    "score": null,
    "resultat": null,
    "forfait": null,
-   "equipementId": null,
-   "salle": null,
+   "equipementId": "3321",
+   "salle": {
+    "nom": "COMPLEXE SPORTIF DE TRIGUERES",
+    "rue": "LIEU DIT L'ILE DU MOULIN",
+    "cp": "45220",
+    "ville": "TRIGUERES",
+    "lat": 47.93578,
+    "lng": 2.94768
+   },
    "url": "https://www.ffhandball.fr/competitions/saison-2026-2027-22/departemental/cd45-championnat-sf-2026-2027-32960/poule-196333/rencontre-2719684/"
   },
   {
@@ -564,7 +578,7 @@
     1,
     1,
     1,
-    1
+    -1
    ],
    "nous": false
   },
@@ -608,7 +622,7 @@
     1,
     1,
     1,
-    1
+    -1
    ],
    "nous": false
   },
@@ -626,10 +640,10 @@
    "bc": 137,
    "diff": 29,
    "forme": [
+    1,
+    1,
+    1,
     -1,
-    1,
-    1,
-    1,
     -1
    ],
    "nous": true
@@ -648,11 +662,11 @@
    "bc": 152,
    "diff": 31,
    "forme": [
-    0,
     1,
     -1,
     -1,
-    1
+    1,
+    -1
    ],
    "nous": false
   },
@@ -673,7 +687,8 @@
     1,
     -1,
     1,
-    1
+    1,
+    -1
    ],
    "nous": false
   },
@@ -692,8 +707,8 @@
    "diff": -28,
    "forme": [
     -1,
-    -1,
     1,
+    -1,
     -1,
     -1
    ],
@@ -715,8 +730,8 @@
    "forme": [
     -1,
     -1,
-    -1,
     1,
+    -1,
     -1
    ],
    "nous": false
