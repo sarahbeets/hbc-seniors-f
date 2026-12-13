@@ -1,6 +1,6 @@
 {
  "version": 1,
- "maj": "2026-12-12T19:51:39.369Z",
+ "maj": "2026-12-13T08:53:05.368Z",
  "equipe": {
   "nom": "HBC CHATEAU-RENARD",
   "court": "Château-Renard",
@@ -283,8 +283,13 @@
     "court": "Val Sologne / Fleury",
     "logo": null
    },
-   "score": null,
-   "resultat": null,
+   "score": {
+    "nous": "26",
+    "eux": "23",
+    "mtNous": "14",
+    "mtEux": "14"
+   },
+   "resultat": "V",
    "forfait": null,
    "equipementId": "2349",
    "salle": {
@@ -565,14 +570,58 @@
    "nom": "VAL SOLOGNE HANDBALL FEMININ",
    "court": "Val Sologne",
    "logo": "data/logos/2019-08-21-c28304b5-5fcf-4bdb-a362-19b12acbf8d0.webp",
-   "pts": 21,
-   "j": 7,
-   "v": 7,
+   "pts": 24,
+   "j": 8,
+   "v": 8,
    "n": 0,
    "d": 0,
-   "bp": 247,
-   "bc": 132,
-   "diff": 115,
+   "bp": 287,
+   "bc": 166,
+   "diff": 121,
+   "forme": [
+    1,
+    1,
+    1,
+    1,
+    1
+   ],
+   "nous": false
+  },
+  {
+   "place": 2,
+   "nom": "HBC CHATEAU-RENARD",
+   "court": "Château-Renard",
+   "logo": "data/logos/2025-09-01-901d6fb7-9d5d-49e3-82ee-a9b9be4d9e9c.webp",
+   "pts": 18,
+   "j": 8,
+   "v": 5,
+   "n": 0,
+   "d": 3,
+   "bp": 192,
+   "bc": 160,
+   "diff": 32,
+   "forme": [
+    1,
+    1,
+    1,
+    -1,
+    1
+   ],
+   "nous": true
+  },
+  {
+   "place": 3,
+   "nom": "HAND BALL CLUB GIEN LOIRET",
+   "court": "Gien",
+   "logo": "data/logos/2022-08-14-3bc57655-d80e-4467-9971-85b7e1387d7a.webp",
+   "pts": 17,
+   "j": 7,
+   "v": 5,
+   "n": 0,
+   "d": 2,
+   "bp": 242,
+   "bc": 158,
+   "diff": 84,
    "forme": [
     1,
     1,
@@ -583,7 +632,7 @@
    "nous": false
   },
   {
-   "place": 2,
+   "place": 4,
    "nom": "UNION SPORTIVE MUNICIPALE DE MONTARGIS HANDBALL",
    "court": "Montargis",
    "logo": "data/logos/2015-07-28-0cba2c60-4f66-4afe-abdf-a1cc34849f70.webp",
@@ -603,50 +652,6 @@
     1
    ],
    "nous": false
-  },
-  {
-   "place": 3,
-   "nom": "HAND BALL CLUB GIEN LOIRET",
-   "court": "Gien",
-   "logo": "data/logos/2022-08-14-3bc57655-d80e-4467-9971-85b7e1387d7a.webp",
-   "pts": 16,
-   "j": 6,
-   "v": 5,
-   "n": 0,
-   "d": 1,
-   "bp": 208,
-   "bc": 118,
-   "diff": 90,
-   "forme": [
-    1,
-    1,
-    1,
-    1,
-    -1
-   ],
-   "nous": false
-  },
-  {
-   "place": 4,
-   "nom": "HBC CHATEAU-RENARD",
-   "court": "Château-Renard",
-   "logo": "data/logos/2025-09-01-901d6fb7-9d5d-49e3-82ee-a9b9be4d9e9c.webp",
-   "pts": 15,
-   "j": 7,
-   "v": 4,
-   "n": 0,
-   "d": 3,
-   "bp": 166,
-   "bc": 137,
-   "diff": 29,
-   "forme": [
-    1,
-    1,
-    1,
-    -1,
-    -1
-   ],
-   "nous": true
   },
   {
    "place": 5,
@@ -672,6 +677,28 @@
   },
   {
    "place": 6,
+   "nom": "OUZOUER SUR LOIRE HB",
+   "court": "Ouzouer-sur-Loire",
+   "logo": "data/logos/2017-09-15-8532a26b-14f4-4c49-806c-2d1eb43fb78a.webp",
+   "pts": 12,
+   "j": 6,
+   "v": 3,
+   "n": 0,
+   "d": 3,
+   "bp": 114,
+   "bc": 132,
+   "diff": -18,
+   "forme": [
+    -1,
+    1,
+    -1,
+    -1,
+    1
+   ],
+   "nous": false
+  },
+  {
+   "place": 7,
    "nom": "HANDBALL CLUB DU BLAISOIS",
    "court": "Blois",
    "logo": "data/logos/2017-07-19-d3b63e9e-b7f6-41e1-9ea0-578305f8e798.webp",
@@ -693,40 +720,18 @@
    "nous": false
   },
   {
-   "place": 7,
-   "nom": "OUZOUER SUR LOIRE HB",
-   "court": "Ouzouer-sur-Loire",
-   "logo": "data/logos/2017-09-15-8532a26b-14f4-4c49-806c-2d1eb43fb78a.webp",
-   "pts": 9,
-   "j": 5,
-   "v": 2,
-   "n": 0,
-   "d": 3,
-   "bp": 95,
-   "bc": 123,
-   "diff": -28,
-   "forme": [
-    -1,
-    1,
-    -1,
-    -1,
-    -1
-   ],
-   "nous": false
-  },
-  {
    "place": 8,
    "nom": "HBC LORRIS",
    "court": "Lorris",
    "logo": "data/logos/2024-05-26-e48ad29e-fb2b-482d-a924-7f55ba65f009.webp",
-   "pts": 9,
-   "j": 7,
+   "pts": 10,
+   "j": 8,
    "v": 1,
    "n": 0,
-   "d": 6,
-   "bp": 95,
-   "bc": 236,
-   "diff": -141,
+   "d": 7,
+   "bp": 104,
+   "bc": 255,
+   "diff": -151,
    "forme": [
     -1,
     -1,
@@ -763,14 +768,14 @@
    "nom": "SF ENTENTE VAL SOLOGNE / FLEURY",
    "court": "Val Sologne / Fleury",
    "logo": null,
-   "pts": 5,
-   "j": 5,
+   "pts": 6,
+   "j": 6,
    "v": 0,
    "n": 0,
-   "d": 5,
-   "bp": 82,
-   "bc": 159,
-   "diff": -77,
+   "d": 6,
+   "bp": 105,
+   "bc": 185,
+   "diff": -80,
    "forme": [
     -1,
     -1,
